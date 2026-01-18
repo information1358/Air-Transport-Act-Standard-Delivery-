@@ -132,3 +132,13 @@ L3	20–30m	외곽 연결 (선택)
 법적 승인 자동 획득
 
 본 표준의 채택 및 운영에 따른 책임은 전적으로 적용 주체에 있다.
+
+
+License Notice
+
+This repository is provided under a **Standard Use License**.
+
+- Reading, review, and discussion are permitted.
+- Adoption for operational or commercial use requires a separate agreement.
+- This standard does not imply any operational responsibility or safety guarantee
+  by the standard provider.
